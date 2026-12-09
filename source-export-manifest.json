@@ -905,6 +905,71 @@
       "sha256_file_bytes": "b60f02a6eff1750377b8f6f46d75b506e3c38d2cbc67afce8c809891ca59d9dd"
     },
     {
+      "path": "matrix_harness_snapshot/README.md",
+      "bytes": 2443,
+      "sha256_file_bytes": "921c7bcdf772eebb206effc4bb8e83c7ea572fd868342d1009862f79899ac9af"
+    },
+    {
+      "path": "matrix_harness_snapshot/__init__.py",
+      "bytes": 263,
+      "sha256_file_bytes": "06df639abe68109a57577fe3fce33ccf6e943ddf29ac0ca8b7dd6c7a6f53e785"
+    },
+    {
+      "path": "matrix_harness_snapshot/_json.py",
+      "bytes": 705,
+      "sha256_file_bytes": "3285425b20b5f53bf17b976f783b965db267f4b50edb4a68e2eeb43a3093c4cc"
+    },
+    {
+      "path": "matrix_harness_snapshot/delivery.py",
+      "bytes": 1611,
+      "sha256_file_bytes": "ce8f2ec3e6d3218883476a9a8c500ff4280addbe66ab03a97669105206a77acd"
+    },
+    {
+      "path": "matrix_harness_snapshot/evaluate.py",
+      "bytes": 5121,
+      "sha256_file_bytes": "220f83574cac65e631a51836189ca313041419d6920980642954d41c13b1dce0"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_declared_datatypes.py",
+      "bytes": 2501,
+      "sha256_file_bytes": "1824e9f39e65b14e2dfa1d554ca4605b76c420f6536dac99ad18fbc55300d280"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_harness.py",
+      "bytes": 6428,
+      "sha256_file_bytes": "3bd775a02401a94b0edbf1fabd118b03e4a76fc40ed283c94e1cb14702794ec8"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_json_context.py",
+      "bytes": 1078,
+      "sha256_file_bytes": "4f2e0e918f9222280b3ed3216b336874f352a5d0c9b35431d00079f88058a41d"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_literal_citations.py",
+      "bytes": 3030,
+      "sha256_file_bytes": "1dc6bc23a310e49aa933f10bca4a97df712b1e0ae8b3e35bc8ecf8ea69a1b3d6"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_reduced_delivery.py",
+      "bytes": 1781,
+      "sha256_file_bytes": "1ebe2fda1aa6b6c6833a5d5b09db44e9fd92616f010db6b6818e01677abb0299"
+    },
+    {
+      "path": "matrix_harness_snapshot/matrix_table_citations.py",
+      "bytes": 1649,
+      "sha256_file_bytes": "ba8df009fb72d1314f1f97aa8fdba6fbb39e357bf0a737f684ff7dccaee574a2"
+    },
+    {
+      "path": "matrix_harness_snapshot/output.schema.json",
+      "bytes": 2201,
+      "sha256_file_bytes": "29525f6532efde394dc17775442f232266bfd37c75a22dfb9643c06d9cf034c1"
+    },
+    {
+      "path": "matrix_harness_snapshot/requirements.txt",
+      "bytes": 20,
+      "sha256_file_bytes": "4046ca1e3a64f4ea791fb4fb3d8566242086ff1c8e2431e2c349e1052ffc6ba0"
+    },
+    {
       "path": "requirements-phase1-inference.txt",
       "bytes": 353,
       "sha256_file_bytes": "6b006a1444899f4f451b26c9919615c7320d93596532da18125ab4516a6115ad"
